@@ -3,3 +3,5 @@
 [MVP List](https://github.com/LinkedLists/js/wiki/MVP-List)
 
 [Wireframe](https://github.com/LinkedLists/js/wiki/Wireframe)
+
+[Technologies and Technical Challenges](https://github.com/LinkedLists/js/wiki/Technologies-and-Technical-Challenges)
