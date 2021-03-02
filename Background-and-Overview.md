@@ -1,1 +1,3 @@
-hi
+Keytar Hero is a 2D game inspired by the game Guitar Hero. Become a keytar hero by timing the correct keypresses for each note at the right time. Similar to Guitar Hero notes will appear at the top and fall towards the bottom of the screen. If the player manages to press the right key before the note disappears then they will earn points that will contribute to their score. Notes must be pressed based on the tempo of the song being played.
+
+The player will first be introduced to a modal that will contain instructions on how to play the game. To start the game the player will press a button as shown in the screen. Unlike Guitar Hero the song will continuously play regardless of the player's performance; however, the player will have the option to mute or to change the volume.
