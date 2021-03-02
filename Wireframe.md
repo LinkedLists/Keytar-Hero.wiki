@@ -1,3 +1,3 @@
 This app will consist of a single screen with game board, game controls, and nav links to the Github, my LinkedIn, and the instructions modal. At the center and the main real estate of the screen will be dedicated to the game itself. On the left will show the scoreboard. On the right, there will be a media icon that will control the volume of the music. It will also show how much of a streak the player is on.
 
-`img here`
+![Wireframe img](https://www.fluidui.com/editor/live/preview/cF9PVWtHOXlPT1FEZFMyMnhPT0lLOTRaNm9GS2wzaHlwbA==)
