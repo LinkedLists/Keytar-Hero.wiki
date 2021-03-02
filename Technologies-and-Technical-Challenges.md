@@ -1,0 +1,4 @@
+## Technologies
+* Javascript 
+* HTML 
+* CSS
