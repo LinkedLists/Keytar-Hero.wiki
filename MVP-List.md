@@ -11,7 +11,8 @@
 * Visuals will be displayed on correctly timed keypresses
 * Correctly timed keypresses will add to the scoreboard
 
-### Scoreboard
-A live scoreboard will keep track of the player's score 
+### Scoreboard UI
+* A live scoreboard will keep track of the player's score 
+* Consecutively played notes will add to a player's streak which increases their score
 
 ## Additional MVPs
