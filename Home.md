@@ -1,1 +1,1 @@
-Welcome to the js wiki!
+[MVP List](https://github.com/LinkedLists/js/wiki/MVP-List)
